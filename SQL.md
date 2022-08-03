@@ -6,7 +6,8 @@ order by minderranking.minderrankingheroname
 ```
 ### heroとdecktrackermappingを結合する
 ```
-select * from hero left outer join decktrackerheronamemapping on hero.id = decktrackerheronamemapping.heroid order by hero.name 
+select * from hero left outer join decktrackerheronamemapping 
+　on hero.id = decktrackerheronamemapping.heroid order by hero.name 
 ```
 
 ### decktrackermappingが紐づいていないheroを抽出する
